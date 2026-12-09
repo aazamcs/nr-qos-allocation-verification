@@ -1,0 +1,212 @@
+[
+  {
+    "file": "data/allocator_campaign_01.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 19888919,
+    "sha256": "061c44eb002784cabbd19a6927c89938cb82d4f3c187f06c5b62e6e7c234e262"
+  },
+  {
+    "file": "data/allocator_campaign_02.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 13181409,
+    "sha256": "16ebd7a08f5e6de1f8e139976805d4b945e659208c1c50c02cb2646cc401496f"
+  },
+  {
+    "file": "data/allocator_campaign_03.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 5874863,
+    "sha256": "65f20c62bfc377ad496fd4f25f7d5e959d0fb0be467c8dba3c7be53f8d5d80e5"
+  },
+  {
+    "file": "data/allocator_campaign_04.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 5632144,
+    "sha256": "54016c3ad9985296b17860ca0cde179307bc4bf9b8acb8cdfc3e4824f6de4825"
+  },
+  {
+    "file": "data/allocator_campaign_05.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 6383046,
+    "sha256": "f28b74df491c45296b5dc9caf7148e263f841faf015ebe1241643cb416091dca"
+  },
+  {
+    "file": "data/allocator_campaign_06.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 5708726,
+    "sha256": "522991ecca26de96affbb6e3586a728b564e476e29a07cf28d738a9d0e49ec50"
+  },
+  {
+    "file": "data/allocator_campaign_07.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 3903019,
+    "sha256": "46cd8143374444cba25a1b2f4d524ca9736c99fae4eebf625e76a02f272e5a8f"
+  },
+  {
+    "file": "data/allocator_campaign_08.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 3472692,
+    "sha256": "6e7490a6c21c1ea8726c5e02d5accd63ed5c2ae04f24e0976122dbc1a517b4dc"
+  },
+  {
+    "file": "data/allocator_campaign_09.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 5460442,
+    "sha256": "5ca727a02f34a6f1d3fd64096cc26f46e360e25698d9cff761caeb72bfd7b0fb"
+  },
+  {
+    "file": "data/allocator_campaign_10.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 5553478,
+    "sha256": "1472363e3fe7f7c246b35fbbcd856737c0c830071e60ab24394637d480ee19c9"
+  },
+  {
+    "file": "data/allocator_campaign_11.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 5317527,
+    "sha256": "ef5915855164d3429ad2e443a71c1decb9304d831f69e945c71d75a962604a61"
+  },
+  {
+    "file": "data/allocator_campaign_12.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 4511792,
+    "sha256": "3d0c270c49c2c429098b7605c58130b5d35ed6741b6c88484f9174661e560021"
+  },
+  {
+    "file": "data/allocator_campaign_13.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 5951409,
+    "sha256": "327036fa9dca1abcc8253f5313fbf7c1193fd45bb781f2468ce66f27b6707363"
+  },
+  {
+    "file": "data/allocator_campaign_14.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 9003296,
+    "sha256": "1e27cb003fa126819dd523a9af68c99db114dab74d6951d53634632bba365393"
+  },
+  {
+    "file": "data/allocator_campaign_15.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 8496788,
+    "sha256": "f697b1c3d101111582c8a273ab1db42ab6f2e9297fc2a640e5acc18cf773ef7d"
+  },
+  {
+    "file": "data/allocator_campaign_16.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 550096,
+    "sha256": "7fc944d0284cee7b54933ebd0c02256c09f1b74f0f7ac191d28b11a85ad2160c"
+  },
+  {
+    "file": "data/allocator_campaign_17.zip",
+    "campaign": "allocator_campaign",
+    "cases": 70,
+    "bytes": 584118,
+    "sha256": "a2931680ad6cc0a79ca7cd2fbd2729a6d12deab878f4c0d0911849e71fcfb2a6"
+  },
+  {
+    "file": "data/allocator_campaign_18.zip",
+    "campaign": "allocator_campaign",
+    "cases": 10,
+    "bytes": 84410,
+    "sha256": "0d4301849935f7b92733825d90ea1210d0523560fb792d4b844dc59b14606abe"
+  },
+  {
+    "file": "data/allocator_factorial_01.zip",
+    "campaign": "allocator_factorial",
+    "cases": 70,
+    "bytes": 5759025,
+    "sha256": "8f2b912d22010d3d901698aebbf0543764414a74128a0b91c0f798ad6b525057"
+  },
+  {
+    "file": "data/allocator_factorial_02.zip",
+    "campaign": "allocator_factorial",
+    "cases": 70,
+    "bytes": 6789422,
+    "sha256": "2d7d0326db7ea7985064cf25f830fb4856630e6d97373767aecc78f09c436402"
+  },
+  {
+    "file": "data/allocator_factorial_03.zip",
+    "campaign": "allocator_factorial",
+    "cases": 70,
+    "bytes": 8747172,
+    "sha256": "0621cb8504fb7fb68ea2223ad31de5f40993b88a55df12d947ec9b2e5f938239"
+  },
+  {
+    "file": "data/allocator_factorial_04.zip",
+    "campaign": "allocator_factorial",
+    "cases": 70,
+    "bytes": 575621,
+    "sha256": "d85b15447fd057d2dc981519c2249024e73414185560446990708220bf02f59f"
+  },
+  {
+    "file": "data/nr_campaign_01.zip",
+    "campaign": "nr_campaign",
+    "cases": 70,
+    "bytes": 930591,
+    "sha256": "6f97e31ede3b774c5eb178d3c435cee9b96eea92fbb81c06ff5e5322c16615d9"
+  },
+  {
+    "file": "data/nr_campaign_02.zip",
+    "campaign": "nr_campaign",
+    "cases": 70,
+    "bytes": 1576299,
+    "sha256": "80da6a57a65d0be053890481a5848ec9da130616afda386cde087412be07bf47"
+  },
+  {
+    "file": "data/nr_campaign_03.zip",
+    "campaign": "nr_campaign",
+    "cases": 70,
+    "bytes": 3184212,
+    "sha256": "e587773994c8536ef8f24a4c8867875a68daa54ed9ec5bfdcc571cb5da1e6684"
+  },
+  {
+    "file": "data/nr_campaign_04.zip",
+    "campaign": "nr_campaign",
+    "cases": 70,
+    "bytes": 2567505,
+    "sha256": "ec66a8bfc46502e81a4cab65bd01a40bea12ee37387035bb771d0ab511c7a852"
+  },
+  {
+    "file": "data/nr_campaign_05.zip",
+    "campaign": "nr_campaign",
+    "cases": 70,
+    "bytes": 2126169,
+    "sha256": "365af2d10d3fd6d616ecf75ac04047b76bdda2f257be3162b4e6e008d788b65e"
+  },
+  {
+    "file": "data/nr_campaign_06.zip",
+    "campaign": "nr_campaign",
+    "cases": 70,
+    "bytes": 6017945,
+    "sha256": "9050e162c6c2d567a0323d9573a0caf616e57575564c27d0d0a4d34d11f895cf"
+  },
+  {
+    "file": "data/nr_campaign_07.zip",
+    "campaign": "nr_campaign",
+    "cases": 60,
+    "bytes": 5636873,
+    "sha256": "e6bf41fcfbe7a92d2bb555fb2a49c4687e6c1666b50465cf3dc0dab2bcd39f01"
+  },
+  {
+    "file": "data/allocator_pilot_01.zip",
+    "campaign": "allocator_pilot",
+    "cases": 8,
+    "bytes": 837426,
+    "sha256": "4d90c786f4113294f34441406bd578427257a7a658fb469ea96778b7fc010dd9"
+  }
+]
